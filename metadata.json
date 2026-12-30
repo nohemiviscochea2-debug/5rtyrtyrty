@@ -1,0 +1,6 @@
+{
+  "name": "KubeLaunch",
+  "description": "Lanzador nativo de Minecraft Java Edition para Android basado en la arquitectura de MojoLauncher con soporte de cuentas locales offline, gestor de instancias, runtimes OpenJDK, renderizadores GL4ES/LTW/Zink y consola en vivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<resources>
+    <color name="obsidian_bg">#FF0D1016</color>
+    <color name="obsidian_surface">#FF141923</color>
+    <color name="obsidian_elevated">#FF1C2330</color>
+    <color name="emerald_primary">#FF2ECC71</color>
+    <color name="cyan_secondary">#FF38BDF8</color>
+    <color name="amber_warn">#FFF59E0B</color>
+    <color name="crimson_error">#FFEF4444</color>
+</resources>
